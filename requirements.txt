@@ -1,0 +1,3 @@
+# Only needed for the cloud providers; Ollama needs no packages
+openai   # LLM_PROVIDER=groq
+# anthropic  # LLM_PROVIDER=anthropic
